@@ -1,0 +1,59 @@
+{
+  "vendor_name": "Summit Industrial Parts",
+  "invoice_number": "BL/2025/813",
+  "invoice_date": "2025-05-27",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 2.0,
+      "unit_price": 375.25,
+      "amount": 750.5
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 2.0,
+      "unit_price": 29.82,
+      "amount": 59.64
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 16.0,
+      "unit_price": 253.91,
+      "amount": 4062.56
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 17.0,
+      "unit_price": 82.93,
+      "amount": 1409.81
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 17.0,
+      "unit_price": 44.66,
+      "amount": 759.22
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 6.0,
+      "unit_price": 38.92,
+      "amount": 233.52
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 3.0,
+      "unit_price": 339.23,
+      "amount": 1017.69
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 8.0,
+      "unit_price": 204.87,
+      "amount": 1638.96
+    }
+  ],
+  "subtotal": 9931.9,
+  "tax": 1986.38,
+  "total": 11918.28
+}

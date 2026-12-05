@@ -1,0 +1,47 @@
+{
+  "vendor_name": "Brightline Logistics GmbH",
+  "invoice_number": "2024-0774",
+  "invoice_date": "2024-09-28",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Standing desk frame",
+      "quantity": 1.0,
+      "unit_price": 27.88,
+      "amount": 27.88
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 16.0,
+      "unit_price": 307.58,
+      "amount": 4921.28
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 3.0,
+      "unit_price": 230.43,
+      "amount": 691.29
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 19.0,
+      "unit_price": 101.25,
+      "amount": 1923.75
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 13.0,
+      "unit_price": 249.72,
+      "amount": 3246.36
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 8.0,
+      "unit_price": 78.05,
+      "amount": 624.4
+    }
+  ],
+  "subtotal": 11434.96,
+  "tax": 0.0,
+  "total": 11434.96
+}

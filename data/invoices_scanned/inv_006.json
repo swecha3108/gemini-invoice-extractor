@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Lumen Print Studio",
+  "invoice_number": "INV-9669",
+  "invoice_date": "2025-10-27",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 11.0,
+      "unit_price": 60.22,
+      "amount": 662.42
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 14.0,
+      "unit_price": 83.29,
+      "amount": 1166.06
+    }
+  ],
+  "subtotal": 1828.48,
+  "tax": 0.0,
+  "total": 1828.48
+}

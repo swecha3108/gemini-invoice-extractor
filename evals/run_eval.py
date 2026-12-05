@@ -12,21 +12,22 @@ sys.path.insert(0, str(ROOT))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 from evals.scoring import (  # noqa: E402
-    ALL_FIELDS, HEADER_FIELDS, invoice_fully_correct, score_invoice)
+    ALL_FIELDS, invoice_fully_correct, score_invoice)
 from extractor.extract import DEFAULT_MODEL, extract_invoice  # noqa: E402
 
-INVOICE_DIR = ROOT / "data" / "invoices"
+DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "evals" / "results"
 PAUSE_SECONDS = 2
 
 
-def main(model: str, limit: int | None, ids: list[str] | None):
-    pdfs = sorted(INVOICE_DIR.glob("inv_*.pdf"))
+def main(model: str, dataset: str, limit: int | None, ids: list[str] | None):
+    invoice_dir = DATA_DIR / dataset
+    pdfs = sorted(invoice_dir.glob("inv_*.pdf"))
     if ids:
         pdfs = [p for p in pdfs if p.stem in ids]
     if limit:
         pdfs = pdfs[:limit]
-    print(f"Model: {model}   invoices: {len(pdfs)}")
+    print(f"Model: {model}   dataset: {dataset}   invoices: {len(pdfs)}")
 
     field_stats = {f: [0, 0] for f in ALL_FIELDS}       # [correct, total]
     currency_stats = defaultdict(lambda: [0, 0])        # [fully correct, total]
@@ -69,7 +70,7 @@ def main(model: str, limit: int | None, ids: list[str] | None):
 
     scored = len(records)
     print("\n" + "=" * 52)
-    print(f"Model: {model}")
+    print(f"Model: {model}   dataset: {dataset}")
     if scored:
         fully = sum(1 for r in records if r["fully_correct"])
         print(f"Invoices fully correct: {fully}/{scored} = {100 * fully / scored:.0f}%")
@@ -97,9 +98,9 @@ def main(model: str, limit: int | None, ids: list[str] | None):
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     safe_model = model.replace("/", "_")
-    out_path = RESULTS_DIR / f"run_{safe_model}_{datetime.now():%Y%m%d_%H%M%S}.json"
+    out_path = RESULTS_DIR / f"run_{dataset}_{safe_model}_{datetime.now():%Y%m%d_%H%M%S}.json"
     out_path.write_text(json.dumps(
-        {"model": model, "records": records, "errors": errors,
+        {"model": model, "dataset": dataset, "records": records, "errors": errors,
          "field_stats": field_stats}, indent=2, default=str), encoding="utf-8")
     print(f"\nSaved details to {out_path.relative_to(ROOT)}")
 
@@ -107,7 +108,9 @@ def main(model: str, limit: int | None, ids: list[str] | None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default=DEFAULT_MODEL)
+    parser.add_argument("--dataset", default="invoices",
+                        help="folder under data/: invoices (clean) or invoices_scanned")
     parser.add_argument("--limit", type=int, default=None, help="only the first N invoices")
     parser.add_argument("--ids", nargs="*", help="e.g. inv_001 inv_005")
     args = parser.parse_args()
-    main(args.model, args.limit, args.ids)
+    main(args.model, args.dataset, args.limit, args.ids)

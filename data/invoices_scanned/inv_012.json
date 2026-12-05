@@ -1,0 +1,47 @@
+{
+  "vendor_name": "Summit Industrial Parts",
+  "invoice_number": "BL/2024/785",
+  "invoice_date": "2024-07-23",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 11.0,
+      "unit_price": 464.86,
+      "amount": 5113.46
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 3.0,
+      "unit_price": 9.61,
+      "amount": 28.83
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 20.0,
+      "unit_price": 499.23,
+      "amount": 9984.6
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 4.0,
+      "unit_price": 41.26,
+      "amount": 165.04
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 7.0,
+      "unit_price": 255.41,
+      "amount": 1787.87
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 5.0,
+      "unit_price": 466.96,
+      "amount": 2334.8
+    }
+  ],
+  "subtotal": 19414.6,
+  "tax": 0.0,
+  "total": 19414.6
+}

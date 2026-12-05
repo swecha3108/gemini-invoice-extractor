@@ -1,0 +1,59 @@
+{
+  "vendor_name": "Lumen Print Studio",
+  "invoice_number": "INV-1822",
+  "invoice_date": "2024-12-27",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 17.0,
+      "unit_price": 216.24,
+      "amount": 3676.08
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 18.0,
+      "unit_price": 225.73,
+      "amount": 4063.14
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 6.0,
+      "unit_price": 373.11,
+      "amount": 2238.66
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 16.0,
+      "unit_price": 227.78,
+      "amount": 3644.48
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 8.0,
+      "unit_price": 420.73,
+      "amount": 3365.84
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 9.0,
+      "unit_price": 384.08,
+      "amount": 3456.72
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 17.0,
+      "unit_price": 244.88,
+      "amount": 4162.96
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 8.0,
+      "unit_price": 140.93,
+      "amount": 1127.44
+    }
+  ],
+  "subtotal": 25735.32,
+  "tax": 0.0,
+  "total": 25735.32
+}
