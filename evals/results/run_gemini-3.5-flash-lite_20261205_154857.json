@@ -1,0 +1,161 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "records": [
+    {
+      "id": "inv_001",
+      "currency": "GBP",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 2.5,
+      "tokens": 869,
+      "extracted": {
+        "vendor_name": "Blue Mesa Consulting",
+        "invoice_number": "BL/2024/242",
+        "invoice_date": "2024-01-21",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 19.0,
+            "unit_price": 213.85,
+            "amount": 4063.15
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 1.0,
+            "unit_price": 51.38,
+            "amount": 51.38
+          }
+        ],
+        "subtotal": 4114.53,
+        "tax": 205.73,
+        "total": 4320.26
+      }
+    },
+    {
+      "id": "inv_002",
+      "currency": "GBP",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 1.1,
+      "tokens": 821,
+      "extracted": {
+        "vendor_name": "Summit Industrial Parts",
+        "invoice_number": "2024-0559",
+        "invoice_date": "2024-12-26",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 14.0,
+            "unit_price": 173.42,
+            "amount": 2427.88
+          }
+        ],
+        "subtotal": 2427.88,
+        "tax": 121.39,
+        "total": 2549.27
+      }
+    },
+    {
+      "id": "inv_003",
+      "currency": "USD",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 1.9,
+      "tokens": 1033,
+      "extracted": {
+        "vendor_name": "Summit Industrial Parts",
+        "invoice_number": "BL/2024/452",
+        "invoice_date": "2024-07-16",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 3.0,
+            "unit_price": 278.26,
+            "amount": 834.78
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 20.0,
+            "unit_price": 443.3,
+            "amount": 8866.0
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 12.0,
+            "unit_price": 290.79,
+            "amount": 3489.48
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 3.0,
+            "unit_price": 27.68,
+            "amount": 83.04
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 8.0,
+            "unit_price": 387.67,
+            "amount": 3101.36
+          }
+        ],
+        "subtotal": 16374.66,
+        "tax": 0.0,
+        "total": 16374.66
+      }
+    }
+  ],
+  "errors": [],
+  "field_stats": {
+    "vendor_name": [
+      3,
+      3
+    ],
+    "invoice_number": [
+      3,
+      3
+    ],
+    "invoice_date": [
+      3,
+      3
+    ],
+    "currency": [
+      3,
+      3
+    ],
+    "subtotal": [
+      3,
+      3
+    ],
+    "tax": [
+      3,
+      3
+    ],
+    "total": [
+      3,
+      3
+    ],
+    "line_item_count": [
+      3,
+      3
+    ],
+    "item_description": [
+      8,
+      8
+    ],
+    "item_quantity": [
+      8,
+      8
+    ],
+    "item_unit_price": [
+      8,
+      8
+    ],
+    "item_amount": [
+      8,
+      8
+    ]
+  }
+}
