@@ -1,0 +1,17 @@
+{
+  "vendor_name": "Summit Industrial Parts",
+  "invoice_number": "2024-0559",
+  "invoice_date": "2024-12-26",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 14.0,
+      "unit_price": 173.42,
+      "amount": 2427.88
+    }
+  ],
+  "subtotal": 2427.88,
+  "tax": 121.39,
+  "total": 2549.27
+}

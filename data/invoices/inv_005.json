@@ -1,0 +1,41 @@
+{
+  "vendor_name": "Orbit Cloud Services",
+  "invoice_number": "INV-7482",
+  "invoice_date": "2025-04-28",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 19.0,
+      "unit_price": 202.7,
+      "amount": 3851.3
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 8.0,
+      "unit_price": 498.68,
+      "amount": 3989.44
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 5.0,
+      "unit_price": 257.22,
+      "amount": 1286.1
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 3.0,
+      "unit_price": 379.11,
+      "amount": 1137.33
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 4.0,
+      "unit_price": 80.66,
+      "amount": 322.64
+    }
+  ],
+  "subtotal": 10586.81,
+  "tax": 529.34,
+  "total": 11116.15
+}

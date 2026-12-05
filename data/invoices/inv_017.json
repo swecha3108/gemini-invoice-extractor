@@ -1,0 +1,47 @@
+{
+  "vendor_name": "Kestrel Safety Equipment",
+  "invoice_number": "2024-0416",
+  "invoice_date": "2024-12-22",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 13.0,
+      "unit_price": 340.27,
+      "amount": 4423.51
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 6.0,
+      "unit_price": 309.68,
+      "amount": 1858.08
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 10.0,
+      "unit_price": 206.01,
+      "amount": 2060.1
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 1.0,
+      "unit_price": 155.42,
+      "amount": 155.42
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 7.0,
+      "unit_price": 217.79,
+      "amount": 1524.53
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 19.0,
+      "unit_price": 305.3,
+      "amount": 5800.7
+    }
+  ],
+  "subtotal": 15822.34,
+  "tax": 1265.79,
+  "total": 17088.13
+}

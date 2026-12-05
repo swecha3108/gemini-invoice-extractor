@@ -1,0 +1,59 @@
+{
+  "vendor_name": "Tandem Packaging Co",
+  "invoice_number": "INV-3143",
+  "invoice_date": "2024-01-23",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 18.0,
+      "unit_price": 22.83,
+      "amount": 410.94
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 12.0,
+      "unit_price": 293.34,
+      "amount": 3520.08
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 5.0,
+      "unit_price": 217.74,
+      "amount": 1088.7
+    },
+    {
+      "description": "A4 copy paper, 500 sheets",
+      "quantity": 2.0,
+      "unit_price": 157.59,
+      "amount": 315.18
+    },
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 2.0,
+      "unit_price": 449.97,
+      "amount": 899.94
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 7.0,
+      "unit_price": 342.62,
+      "amount": 2398.34
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 4.0,
+      "unit_price": 180.07,
+      "amount": 720.28
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 18.0,
+      "unit_price": 442.65,
+      "amount": 7967.7
+    }
+  ],
+  "subtotal": 17321.16,
+  "tax": 1732.12,
+  "total": 19053.28
+}

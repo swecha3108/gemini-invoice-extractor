@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Harbor & Finch Ltd",
+  "invoice_number": "INV-1828",
+  "invoice_date": "2025-09-16",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 14.0,
+      "unit_price": 245.39,
+      "amount": 3435.46
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 7.0,
+      "unit_price": 433.0,
+      "amount": 3031.0
+    }
+  ],
+  "subtotal": 6466.46,
+  "tax": 0.0,
+  "total": 6466.46
+}

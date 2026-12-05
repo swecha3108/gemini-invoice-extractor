@@ -1,0 +1,53 @@
+{
+  "vendor_name": "Cedar Valley Foods",
+  "invoice_number": "BL/2025/993",
+  "invoice_date": "2025-09-18",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 12.0,
+      "unit_price": 221.86,
+      "amount": 2662.32
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 17.0,
+      "unit_price": 228.49,
+      "amount": 3884.33
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 8.0,
+      "unit_price": 116.23,
+      "amount": 929.84
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 11.0,
+      "unit_price": 15.41,
+      "amount": 169.51
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 18.0,
+      "unit_price": 118.91,
+      "amount": 2140.38
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 8.0,
+      "unit_price": 8.56,
+      "amount": 68.48
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 2.0,
+      "unit_price": 118.33,
+      "amount": 236.66
+    }
+  ],
+  "subtotal": 10091.52,
+  "tax": 0.0,
+  "total": 10091.52
+}
