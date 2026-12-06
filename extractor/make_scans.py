@@ -5,7 +5,7 @@ import random
 import shutil
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import pymupdf as fitz  # PyMuPDF
 from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[1]

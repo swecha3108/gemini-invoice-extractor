@@ -12,7 +12,7 @@ import shutil
 from datetime import date
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import pymupdf as fitz  # PyMuPDF
 from PIL import Image
 
 from extractor.generate_invoices import ITEMS, STYLES, draw_pdf, make_invoice
