@@ -21,6 +21,9 @@ RETRYABLE = ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")
 PROMPT = """Extract the invoice data from this document.
 Rules:
 - invoice_date must be in YYYY-MM-DD format, whatever format the document uses.
+- For numeric dates where the day and month are both 12 or less (for example
+  03/04/2025), read the date month-first when the currency is USD and day-first
+  for any other currency.
 - Amounts are plain numbers with a dot as the decimal separator, with no currency
   symbols and no thousands separators (for example 1.234,50 EUR becomes 1234.5).
 - currency is the 3-letter code (USD, EUR or GBP).
