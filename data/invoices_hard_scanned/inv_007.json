@@ -1,0 +1,131 @@
+{
+  "vendor_name": "Summit Industrial Parts",
+  "invoice_number": "INV-I0l808",
+  "invoice_date": "2024-03-04",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 18.0,
+      "unit_price": 307.8,
+      "amount": 5540.4
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 5.0,
+      "unit_price": 120.17,
+      "amount": 600.85
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 12.0,
+      "unit_price": 451.83,
+      "amount": 5421.96
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 11.0,
+      "unit_price": 303.55,
+      "amount": 3339.05
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 17.0,
+      "unit_price": 499.3,
+      "amount": 8488.1
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 7.0,
+      "unit_price": 402.41,
+      "amount": 2816.87
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 16.0,
+      "unit_price": 57.56,
+      "amount": 920.96
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 2.0,
+      "unit_price": 382.19,
+      "amount": 764.38
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 20.0,
+      "unit_price": 259.84,
+      "amount": 5196.8
+    },
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 19.0,
+      "unit_price": 243.23,
+      "amount": 4621.37
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 7.0,
+      "unit_price": 96.35,
+      "amount": 674.45
+    },
+    {
+      "description": "A4 copy paper, 500 sheets",
+      "quantity": 7.0,
+      "unit_price": 90.38,
+      "amount": 632.66
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 6.0,
+      "unit_price": 495.2,
+      "amount": 2971.2
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 4.0,
+      "unit_price": 291.99,
+      "amount": 1167.96
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 5.0,
+      "unit_price": 475.99,
+      "amount": 2379.95
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 15.0,
+      "unit_price": 43.41,
+      "amount": 651.15
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 4.0,
+      "unit_price": 166.78,
+      "amount": 667.12
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 15.0,
+      "unit_price": 216.09,
+      "amount": 3241.35
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 12.0,
+      "unit_price": 217.89,
+      "amount": 2614.68
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 20.0,
+      "unit_price": 189.71,
+      "amount": 3794.2
+    }
+  ],
+  "subtotal": 56505.46,
+  "tax": 2825.27,
+  "total": 59330.73
+}

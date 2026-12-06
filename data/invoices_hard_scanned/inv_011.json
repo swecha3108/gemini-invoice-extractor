@@ -1,0 +1,101 @@
+{
+  "vendor_name": "Tandem Packaging Co",
+  "invoice_number": "INV-lO15O5",
+  "invoice_date": "2024-02-08",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Training workshop seat",
+      "quantity": 13.0,
+      "unit_price": 484.05,
+      "amount": 6292.65
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 17.0,
+      "unit_price": 127.91,
+      "amount": 2174.47
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 12.0,
+      "unit_price": 415.12,
+      "amount": 4981.44
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 1.0,
+      "unit_price": 184.84,
+      "amount": 184.84
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 13.0,
+      "unit_price": 294.48,
+      "amount": 3828.24
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 7.0,
+      "unit_price": 370.72,
+      "amount": 2595.04
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 12.0,
+      "unit_price": 399.56,
+      "amount": 4794.72
+    },
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 18.0,
+      "unit_price": 81.62,
+      "amount": 1469.16
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 9.0,
+      "unit_price": 369.84,
+      "amount": 3328.56
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 11.0,
+      "unit_price": 46.93,
+      "amount": 516.23
+    },
+    {
+      "description": "A4 copy paper, 500 sheets",
+      "quantity": 5.0,
+      "unit_price": 53.24,
+      "amount": 266.2
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 14.0,
+      "unit_price": 126.5,
+      "amount": 1771.0
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 8.0,
+      "unit_price": 247.06,
+      "amount": 1976.48
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 17.0,
+      "unit_price": 172.39,
+      "amount": 2930.63
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 15.0,
+      "unit_price": 200.22,
+      "amount": 3003.3
+    }
+  ],
+  "subtotal": 40112.96,
+  "tax": 8022.59,
+  "total": 48135.55
+}

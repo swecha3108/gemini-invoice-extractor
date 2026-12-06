@@ -1,0 +1,119 @@
+{
+  "vendor_name": "Brightline Logistics GmbH",
+  "invoice_number": "INV-S12O85",
+  "invoice_date": "2025-03-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Standing desk frame",
+      "quantity": 1.0,
+      "unit_price": 378.75,
+      "amount": 378.75
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 18.0,
+      "unit_price": 358.51,
+      "amount": 6453.18
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 6.0,
+      "unit_price": 117.1,
+      "amount": 702.6
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 12.0,
+      "unit_price": 272.15,
+      "amount": 3265.8
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 17.0,
+      "unit_price": 252.71,
+      "amount": 4296.07
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 6.0,
+      "unit_price": 199.79,
+      "amount": 1198.74
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 3.0,
+      "unit_price": 488.79,
+      "amount": 1466.37
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 18.0,
+      "unit_price": 488.49,
+      "amount": 8792.82
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 11.0,
+      "unit_price": 134.63,
+      "amount": 1480.93
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 1.0,
+      "unit_price": 177.51,
+      "amount": 177.51
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 3.0,
+      "unit_price": 23.38,
+      "amount": 70.14
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 11.0,
+      "unit_price": 277.4,
+      "amount": 3051.4
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 9.0,
+      "unit_price": 246.29,
+      "amount": 2216.61
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 1.0,
+      "unit_price": 113.06,
+      "amount": 113.06
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 3.0,
+      "unit_price": 217.32,
+      "amount": 651.96
+    },
+    {
+      "description": "A4 copy paper, 500 sheets",
+      "quantity": 2.0,
+      "unit_price": 90.58,
+      "amount": 181.16
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 11.0,
+      "unit_price": 344.86,
+      "amount": 3793.46
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 5.0,
+      "unit_price": 237.93,
+      "amount": 1189.65
+    }
+  ],
+  "subtotal": 39480.21,
+  "tax": 1974.01,
+  "total": 41454.22
+}

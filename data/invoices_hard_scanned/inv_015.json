@@ -1,0 +1,113 @@
+{
+  "vendor_name": "Summit Industrial Parts",
+  "invoice_number": "INV-B0BlS0",
+  "invoice_date": "2025-12-06",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Training workshop seat",
+      "quantity": 7.0,
+      "unit_price": 285.85,
+      "amount": 2000.95
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 1.0,
+      "unit_price": 315.42,
+      "amount": 315.42
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 7.0,
+      "unit_price": 389.42,
+      "amount": 2725.94
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 10.0,
+      "unit_price": 344.11,
+      "amount": 3441.1
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 12.0,
+      "unit_price": 124.23,
+      "amount": 1490.76
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 19.0,
+      "unit_price": 184.73,
+      "amount": 3509.87
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 6.0,
+      "unit_price": 96.86,
+      "amount": 581.16
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 18.0,
+      "unit_price": 406.57,
+      "amount": 7318.26
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 15.0,
+      "unit_price": 20.85,
+      "amount": 312.75
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 6.0,
+      "unit_price": 392.44,
+      "amount": 2354.64
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 5.0,
+      "unit_price": 157.29,
+      "amount": 786.45
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 13.0,
+      "unit_price": 309.53,
+      "amount": 4023.89
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 1.0,
+      "unit_price": 83.48,
+      "amount": 83.48
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 14.0,
+      "unit_price": 236.67,
+      "amount": 3313.38
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 5.0,
+      "unit_price": 266.29,
+      "amount": 1331.45
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 4.0,
+      "unit_price": 286.91,
+      "amount": 1147.64
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 6.0,
+      "unit_price": 171.44,
+      "amount": 1028.64
+    }
+  ],
+  "subtotal": 35765.78,
+  "tax": 1788.29,
+  "total": 37554.07
+}

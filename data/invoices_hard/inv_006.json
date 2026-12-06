@@ -1,0 +1,113 @@
+{
+  "vendor_name": "Brightline Logistics GmbH",
+  "invoice_number": "INV-O585Z0",
+  "invoice_date": "2025-01-09",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 10.0,
+      "unit_price": 337.29,
+      "amount": 3372.9
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 20.0,
+      "unit_price": 108.08,
+      "amount": 2161.6
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 5.0,
+      "unit_price": 484.38,
+      "amount": 2421.9
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 17.0,
+      "unit_price": 140.12,
+      "amount": 2382.04
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 16.0,
+      "unit_price": 104.48,
+      "amount": 1671.68
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 14.0,
+      "unit_price": 450.94,
+      "amount": 6313.16
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 16.0,
+      "unit_price": 264.87,
+      "amount": 4237.92
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 4.0,
+      "unit_price": 99.77,
+      "amount": 399.08
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 20.0,
+      "unit_price": 19.56,
+      "amount": 391.2
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 9.0,
+      "unit_price": 69.08,
+      "amount": 621.72
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 1.0,
+      "unit_price": 22.63,
+      "amount": 22.63
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 5.0,
+      "unit_price": 117.49,
+      "amount": 587.45
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 10.0,
+      "unit_price": 164.43,
+      "amount": 1644.3
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 12.0,
+      "unit_price": 126.01,
+      "amount": 1512.12
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 16.0,
+      "unit_price": 56.92,
+      "amount": 910.72
+    },
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 19.0,
+      "unit_price": 65.78,
+      "amount": 1249.82
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 17.0,
+      "unit_price": 313.65,
+      "amount": 5332.05
+    }
+  ],
+  "subtotal": 35232.29,
+  "tax": 7046.46,
+  "total": 42278.75
+}

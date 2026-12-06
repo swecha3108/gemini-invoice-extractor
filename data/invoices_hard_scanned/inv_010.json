@@ -1,0 +1,113 @@
+{
+  "vendor_name": "Brightline Logistics GmbH",
+  "invoice_number": "INV-SSB1BB",
+  "invoice_date": "2024-11-06",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 2.0,
+      "unit_price": 9.69,
+      "amount": 19.38
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 9.0,
+      "unit_price": 215.47,
+      "amount": 1939.23
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 20.0,
+      "unit_price": 23.83,
+      "amount": 476.6
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 8.0,
+      "unit_price": 273.12,
+      "amount": 2184.96
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 5.0,
+      "unit_price": 328.56,
+      "amount": 1642.8
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 20.0,
+      "unit_price": 166.07,
+      "amount": 3321.4
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 18.0,
+      "unit_price": 380.7,
+      "amount": 6852.6
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 6.0,
+      "unit_price": 216.69,
+      "amount": 1300.14
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 12.0,
+      "unit_price": 292.39,
+      "amount": 3508.68
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 15.0,
+      "unit_price": 438.21,
+      "amount": 6573.15
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 3.0,
+      "unit_price": 274.1,
+      "amount": 822.3
+    },
+    {
+      "description": "Safety helmet, class E",
+      "quantity": 14.0,
+      "unit_price": 284.29,
+      "amount": 3980.06
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 16.0,
+      "unit_price": 408.57,
+      "amount": 6537.12
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 15.0,
+      "unit_price": 152.94,
+      "amount": 2294.1
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 1.0,
+      "unit_price": 42.66,
+      "amount": 42.66
+    },
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 7.0,
+      "unit_price": 455.79,
+      "amount": 3190.53
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 20.0,
+      "unit_price": 45.45,
+      "amount": 909.0
+    }
+  ],
+  "subtotal": 45594.71,
+  "tax": 0.0,
+  "total": 45594.71
+}

@@ -1,0 +1,1884 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "dataset": "invoices_hard",
+  "records": [
+    {
+      "id": "inv_001",
+      "currency": "EUR",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 5.1,
+      "tokens": 1741,
+      "extracted": {
+        "vendor_name": "Harbor & Finch Ltd",
+        "invoice_number": "INV-OSBSZ1",
+        "invoice_date": "2024-04-10",
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 5.0,
+            "unit_price": 49.88,
+            "amount": 249.4
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 2.0,
+            "unit_price": 299.74,
+            "amount": 599.48
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 13.0,
+            "unit_price": 482.56,
+            "amount": 6273.28
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 1.0,
+            "unit_price": 39.76,
+            "amount": 39.76
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 4.0,
+            "unit_price": 203.2,
+            "amount": 812.8
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 10.0,
+            "unit_price": 196.32,
+            "amount": 1963.2
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 1.0,
+            "unit_price": 424.42,
+            "amount": 424.42
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 1.0,
+            "unit_price": 110.68,
+            "amount": 110.68
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 2.0,
+            "unit_price": 237.64,
+            "amount": 475.28
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 13.0,
+            "unit_price": 212.8,
+            "amount": 2766.4
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 19.0,
+            "unit_price": 316.58,
+            "amount": 6015.02
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 9.0,
+            "unit_price": 171.76,
+            "amount": 1545.84
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 10.0,
+            "unit_price": 169.63,
+            "amount": 1696.3
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 14.0,
+            "unit_price": 380.23,
+            "amount": 5323.22
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 4.0,
+            "unit_price": 71.63,
+            "amount": 286.52
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 4.0,
+            "unit_price": 10.42,
+            "amount": 41.68
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 15.0,
+            "unit_price": 399.53,
+            "amount": 5992.95
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 6.0,
+            "unit_price": 342.63,
+            "amount": 2055.78
+          }
+        ],
+        "subtotal": 36672.01,
+        "tax": 7334.4,
+        "total": 44006.41
+      }
+    },
+    {
+      "id": "inv_002",
+      "currency": "USD",
+      "fully_correct": false,
+      "problems": [
+        "invoice_date: expected '2025-10-11', got '2025-11-10'"
+      ],
+      "latency_s": 3.0,
+      "tokens": 1632,
+      "extracted": {
+        "vendor_name": "Summit Industrial Parts",
+        "invoice_number": "INV-Z0OI1S",
+        "invoice_date": "2025-11-10",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 19.0,
+            "unit_price": 155.55,
+            "amount": 2955.45
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 19.0,
+            "unit_price": 72.19,
+            "amount": 1371.61
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 13.0,
+            "unit_price": 95.5,
+            "amount": 1241.5
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 5.0,
+            "unit_price": 158.85,
+            "amount": 794.25
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 8.0,
+            "unit_price": 409.81,
+            "amount": 3278.48
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 8.0,
+            "unit_price": 364.07,
+            "amount": 2912.56
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 6.0,
+            "unit_price": 371.02,
+            "amount": 2226.12
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 18.0,
+            "unit_price": 102.31,
+            "amount": 1841.58
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 13.0,
+            "unit_price": 441.68,
+            "amount": 5741.84
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 20.0,
+            "unit_price": 43.86,
+            "amount": 877.2
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 2.0,
+            "unit_price": 56.4,
+            "amount": 112.8
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 2.0,
+            "unit_price": 258.62,
+            "amount": 517.24
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 9.0,
+            "unit_price": 123.01,
+            "amount": 1107.09
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 13.0,
+            "unit_price": 132.21,
+            "amount": 1718.73
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 20.0,
+            "unit_price": 248.04,
+            "amount": 4960.8
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 17.0,
+            "unit_price": 91.84,
+            "amount": 1561.28
+          }
+        ],
+        "subtotal": 33218.53,
+        "tax": 0.0,
+        "total": 33218.53
+      }
+    },
+    {
+      "id": "inv_003",
+      "currency": "GBP",
+      "fully_correct": false,
+      "problems": [
+        "invoice_number: expected 'INV-BlOOZ2', got 'INV-BIOOZ2'"
+      ],
+      "latency_s": 3.3,
+      "tokens": 1527,
+      "extracted": {
+        "vendor_name": "Tandem Packaging Co",
+        "invoice_number": "INV-BIOOZ2",
+        "invoice_date": "2024-01-08",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 6.0,
+            "unit_price": 144.57,
+            "amount": 867.42
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 17.0,
+            "unit_price": 288.22,
+            "amount": 4899.74
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 5.0,
+            "unit_price": 50.64,
+            "amount": 253.2
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 5.0,
+            "unit_price": 446.02,
+            "amount": 2230.1
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 11.0,
+            "unit_price": 330.18,
+            "amount": 3631.98
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 11.0,
+            "unit_price": 179.16,
+            "amount": 1970.76
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 16.0,
+            "unit_price": 450.91,
+            "amount": 7214.56
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 14.0,
+            "unit_price": 472.4,
+            "amount": 6613.6
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 1.0,
+            "unit_price": 432.42,
+            "amount": 432.42
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 19.0,
+            "unit_price": 12.19,
+            "amount": 231.61
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 13.0,
+            "unit_price": 192.69,
+            "amount": 2504.97
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 1.0,
+            "unit_price": 306.39,
+            "amount": 306.39
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 3.0,
+            "unit_price": 49.87,
+            "amount": 149.61
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 4.0,
+            "unit_price": 496.69,
+            "amount": 1986.76
+          }
+        ],
+        "subtotal": 33293.12,
+        "tax": 6658.62,
+        "total": 39951.74
+      }
+    },
+    {
+      "id": "inv_004",
+      "currency": "GBP",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 4.2,
+      "tokens": 1801,
+      "extracted": {
+        "vendor_name": "Summit Industrial Parts",
+        "invoice_number": "INV-SlOBlI",
+        "invoice_date": "2025-10-11",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 20.0,
+            "unit_price": 48.43,
+            "amount": 968.6
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 19.0,
+            "unit_price": 460.8,
+            "amount": 8755.2
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 7.0,
+            "unit_price": 72.41,
+            "amount": 506.87
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 16.0,
+            "unit_price": 178.62,
+            "amount": 2857.92
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 2.0,
+            "unit_price": 357.05,
+            "amount": 714.1
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 9.0,
+            "unit_price": 411.82,
+            "amount": 3706.38
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 4.0,
+            "unit_price": 228.07,
+            "amount": 912.28
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 9.0,
+            "unit_price": 463.24,
+            "amount": 4169.16
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 14.0,
+            "unit_price": 194.36,
+            "amount": 2721.04
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 17.0,
+            "unit_price": 249.47,
+            "amount": 4240.99
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 11.0,
+            "unit_price": 359.56,
+            "amount": 3955.16
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 20.0,
+            "unit_price": 228.98,
+            "amount": 4579.6
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 3.0,
+            "unit_price": 415.22,
+            "amount": 1245.66
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 9.0,
+            "unit_price": 437.05,
+            "amount": 3933.45
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 2.0,
+            "unit_price": 340.74,
+            "amount": 681.48
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 9.0,
+            "unit_price": 287.44,
+            "amount": 2586.96
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 10.0,
+            "unit_price": 326.4,
+            "amount": 3264.0
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 19.0,
+            "unit_price": 14.46,
+            "amount": 274.74
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 5.0,
+            "unit_price": 205.57,
+            "amount": 1027.85
+          }
+        ],
+        "subtotal": 51101.44,
+        "tax": 0.0,
+        "total": 51101.44
+      }
+    },
+    {
+      "id": "inv_005",
+      "currency": "USD",
+      "fully_correct": false,
+      "problems": [
+        "invoice_date: expected '2025-03-08', got '2025-08-03'"
+      ],
+      "latency_s": 3.2,
+      "tokens": 1748,
+      "extracted": {
+        "vendor_name": "Brightline Logistics GmbH",
+        "invoice_number": "INV-S12O85",
+        "invoice_date": "2025-08-03",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Standing desk frame",
+            "quantity": 1.0,
+            "unit_price": 378.75,
+            "amount": 378.75
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 18.0,
+            "unit_price": 358.51,
+            "amount": 6453.18
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 6.0,
+            "unit_price": 117.1,
+            "amount": 702.6
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 12.0,
+            "unit_price": 272.15,
+            "amount": 3265.8
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 17.0,
+            "unit_price": 252.71,
+            "amount": 4296.07
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 6.0,
+            "unit_price": 199.79,
+            "amount": 1198.74
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 3.0,
+            "unit_price": 488.79,
+            "amount": 1466.37
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 18.0,
+            "unit_price": 488.49,
+            "amount": 8792.82
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 11.0,
+            "unit_price": 134.63,
+            "amount": 1480.93
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 1.0,
+            "unit_price": 177.51,
+            "amount": 177.51
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 3.0,
+            "unit_price": 23.38,
+            "amount": 70.14
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 11.0,
+            "unit_price": 277.4,
+            "amount": 3051.4
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 9.0,
+            "unit_price": 246.29,
+            "amount": 2216.61
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 1.0,
+            "unit_price": 113.06,
+            "amount": 113.06
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 3.0,
+            "unit_price": 217.32,
+            "amount": 651.96
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 2.0,
+            "unit_price": 90.58,
+            "amount": 181.16
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 11.0,
+            "unit_price": 344.86,
+            "amount": 3793.46
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 5.0,
+            "unit_price": 237.93,
+            "amount": 1189.65
+          }
+        ],
+        "subtotal": 39480.21,
+        "tax": 1974.01,
+        "total": 41454.22
+      }
+    },
+    {
+      "id": "inv_006",
+      "currency": "GBP",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 3.8,
+      "tokens": 1691,
+      "extracted": {
+        "vendor_name": "Brightline Logistics GmbH",
+        "invoice_number": "INV-O585Z0",
+        "invoice_date": "2025-01-09",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 10.0,
+            "unit_price": 337.29,
+            "amount": 3372.9
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 20.0,
+            "unit_price": 108.08,
+            "amount": 2161.6
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 5.0,
+            "unit_price": 484.38,
+            "amount": 2421.9
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 17.0,
+            "unit_price": 140.12,
+            "amount": 2382.04
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 16.0,
+            "unit_price": 104.48,
+            "amount": 1671.68
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 14.0,
+            "unit_price": 450.94,
+            "amount": 6313.16
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 16.0,
+            "unit_price": 264.87,
+            "amount": 4237.92
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 4.0,
+            "unit_price": 99.77,
+            "amount": 399.08
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 20.0,
+            "unit_price": 19.56,
+            "amount": 391.2
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 9.0,
+            "unit_price": 69.08,
+            "amount": 621.72
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 1.0,
+            "unit_price": 22.63,
+            "amount": 22.63
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 5.0,
+            "unit_price": 117.49,
+            "amount": 587.45
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 10.0,
+            "unit_price": 164.43,
+            "amount": 1644.3
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 12.0,
+            "unit_price": 126.01,
+            "amount": 1512.12
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 16.0,
+            "unit_price": 56.92,
+            "amount": 910.72
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 19.0,
+            "unit_price": 65.78,
+            "amount": 1249.82
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 17.0,
+            "unit_price": 313.65,
+            "amount": 5332.05
+          }
+        ],
+        "subtotal": 35232.29,
+        "tax": 7046.46,
+        "total": 42278.75
+      }
+    },
+    {
+      "id": "inv_007",
+      "currency": "USD",
+      "fully_correct": false,
+      "problems": [
+        "invoice_date: expected '2024-03-04', got '2024-04-03'"
+      ],
+      "latency_s": 3.8,
+      "tokens": 1850,
+      "extracted": {
+        "vendor_name": "Summit Industrial Parts",
+        "invoice_number": "INV-I0l808",
+        "invoice_date": "2024-04-03",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 18.0,
+            "unit_price": 307.8,
+            "amount": 5540.4
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 5.0,
+            "unit_price": 120.17,
+            "amount": 600.85
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 12.0,
+            "unit_price": 451.83,
+            "amount": 5421.96
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 11.0,
+            "unit_price": 303.55,
+            "amount": 3339.05
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 17.0,
+            "unit_price": 499.3,
+            "amount": 8488.1
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 7.0,
+            "unit_price": 402.41,
+            "amount": 2816.87
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 16.0,
+            "unit_price": 57.56,
+            "amount": 920.96
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 2.0,
+            "unit_price": 382.19,
+            "amount": 764.38
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 20.0,
+            "unit_price": 259.84,
+            "amount": 5196.8
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 19.0,
+            "unit_price": 243.23,
+            "amount": 4621.37
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 7.0,
+            "unit_price": 96.35,
+            "amount": 674.45
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 7.0,
+            "unit_price": 90.38,
+            "amount": 632.66
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 6.0,
+            "unit_price": 495.2,
+            "amount": 2971.2
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 4.0,
+            "unit_price": 291.99,
+            "amount": 1167.96
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 5.0,
+            "unit_price": 475.99,
+            "amount": 2379.95
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 15.0,
+            "unit_price": 43.41,
+            "amount": 651.15
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 4.0,
+            "unit_price": 166.78,
+            "amount": 667.12
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 15.0,
+            "unit_price": 216.09,
+            "amount": 3241.35
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 12.0,
+            "unit_price": 217.89,
+            "amount": 2614.68
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 20.0,
+            "unit_price": 189.71,
+            "amount": 3794.2
+          }
+        ],
+        "subtotal": 56505.46,
+        "tax": 2825.27,
+        "total": 59330.73
+      }
+    },
+    {
+      "id": "inv_008",
+      "currency": "EUR",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 4.0,
+      "tokens": 1854,
+      "extracted": {
+        "vendor_name": "Blue Mesa Consulting",
+        "invoice_number": "INV-I8IB5B",
+        "invoice_date": "2025-05-02",
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 11.0,
+            "unit_price": 447.13,
+            "amount": 4918.43
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 13.0,
+            "unit_price": 286.99,
+            "amount": 3730.87
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 10.0,
+            "unit_price": 172.22,
+            "amount": 1722.2
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 13.0,
+            "unit_price": 286.94,
+            "amount": 3730.22
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 18.0,
+            "unit_price": 43.03,
+            "amount": 774.54
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 17.0,
+            "unit_price": 499.94,
+            "amount": 8498.98
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 7.0,
+            "unit_price": 352.12,
+            "amount": 2464.84
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 13.0,
+            "unit_price": 490.14,
+            "amount": 6371.82
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 1.0,
+            "unit_price": 61.81,
+            "amount": 61.81
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 4.0,
+            "unit_price": 370.7,
+            "amount": 1482.8
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 9.0,
+            "unit_price": 224.61,
+            "amount": 2021.49
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 17.0,
+            "unit_price": 29.98,
+            "amount": 509.66
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 7.0,
+            "unit_price": 325.76,
+            "amount": 2280.32
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 1.0,
+            "unit_price": 53.73,
+            "amount": 53.73
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 9.0,
+            "unit_price": 141.47,
+            "amount": 1273.23
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 11.0,
+            "unit_price": 277.28,
+            "amount": 3050.08
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 17.0,
+            "unit_price": 210.77,
+            "amount": 3583.09
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 17.0,
+            "unit_price": 286.15,
+            "amount": 4864.55
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 4.0,
+            "unit_price": 320.82,
+            "amount": 1283.28
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 3.0,
+            "unit_price": 276.96,
+            "amount": 830.88
+          }
+        ],
+        "subtotal": 53506.82,
+        "tax": 2675.34,
+        "total": 56182.16
+      }
+    },
+    {
+      "id": "inv_009",
+      "currency": "USD",
+      "fully_correct": false,
+      "problems": [
+        "invoice_date: expected '2025-09-05', got '2025-05-09'"
+      ],
+      "latency_s": 3.4,
+      "tokens": 1807,
+      "extracted": {
+        "vendor_name": "Orbit Cloud Services",
+        "invoice_number": "INV-S2l5l2",
+        "invoice_date": "2025-05-09",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 16.0,
+            "unit_price": 213.25,
+            "amount": 3412.0
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 14.0,
+            "unit_price": 360.97,
+            "amount": 5053.58
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 9.0,
+            "unit_price": 486.72,
+            "amount": 4380.48
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 8.0,
+            "unit_price": 27.49,
+            "amount": 219.92
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 4.0,
+            "unit_price": 468.95,
+            "amount": 1875.8
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 15.0,
+            "unit_price": 76.46,
+            "amount": 1146.9
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 8.0,
+            "unit_price": 303.79,
+            "amount": 2430.32
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 4.0,
+            "unit_price": 29.95,
+            "amount": 119.8
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 14.0,
+            "unit_price": 230.57,
+            "amount": 3227.98
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 7.0,
+            "unit_price": 431.26,
+            "amount": 3018.82
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 12.0,
+            "unit_price": 266.41,
+            "amount": 3196.92
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 4.0,
+            "unit_price": 184.83,
+            "amount": 739.32
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 5.0,
+            "unit_price": 335.61,
+            "amount": 1678.05
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 15.0,
+            "unit_price": 302.52,
+            "amount": 4537.8
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 19.0,
+            "unit_price": 342.59,
+            "amount": 6509.21
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 12.0,
+            "unit_price": 390.09,
+            "amount": 4681.08
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 17.0,
+            "unit_price": 408.49,
+            "amount": 6944.33
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 5.0,
+            "unit_price": 476.55,
+            "amount": 2382.75
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 5.0,
+            "unit_price": 123.01,
+            "amount": 615.05
+          }
+        ],
+        "subtotal": 56170.11,
+        "tax": 11234.02,
+        "total": 67404.13
+      }
+    },
+    {
+      "id": "inv_010",
+      "currency": "GBP",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 3.8,
+      "tokens": 1684,
+      "extracted": {
+        "vendor_name": "Brightline Logistics GmbH",
+        "invoice_number": "INV-SSB1BB",
+        "invoice_date": "2024-11-06",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 2.0,
+            "unit_price": 9.69,
+            "amount": 19.38
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 9.0,
+            "unit_price": 215.47,
+            "amount": 1939.23
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 20.0,
+            "unit_price": 23.83,
+            "amount": 476.6
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 8.0,
+            "unit_price": 273.12,
+            "amount": 2184.96
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 5.0,
+            "unit_price": 328.56,
+            "amount": 1642.8
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 20.0,
+            "unit_price": 166.07,
+            "amount": 3321.4
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 18.0,
+            "unit_price": 380.7,
+            "amount": 6852.6
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 6.0,
+            "unit_price": 216.69,
+            "amount": 1300.14
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 12.0,
+            "unit_price": 292.39,
+            "amount": 3508.68
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 15.0,
+            "unit_price": 438.21,
+            "amount": 6573.15
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 3.0,
+            "unit_price": 274.1,
+            "amount": 822.3
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 14.0,
+            "unit_price": 284.29,
+            "amount": 3980.06
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 16.0,
+            "unit_price": 408.57,
+            "amount": 6537.12
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 15.0,
+            "unit_price": 152.94,
+            "amount": 2294.1
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 1.0,
+            "unit_price": 42.66,
+            "amount": 42.66
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 7.0,
+            "unit_price": 455.79,
+            "amount": 3190.53
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 20.0,
+            "unit_price": 45.45,
+            "amount": 909.0
+          }
+        ],
+        "subtotal": 45594.71,
+        "tax": 0.0,
+        "total": 45594.71
+      }
+    },
+    {
+      "id": "inv_011",
+      "currency": "EUR",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 3.8,
+      "tokens": 1601,
+      "extracted": {
+        "vendor_name": "Tandem Packaging Co",
+        "invoice_number": "INV-lO15O5",
+        "invoice_date": "2024-02-08",
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Training workshop seat",
+            "quantity": 13.0,
+            "unit_price": 484.05,
+            "amount": 6292.65
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 17.0,
+            "unit_price": 127.91,
+            "amount": 2174.47
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 12.0,
+            "unit_price": 415.12,
+            "amount": 4981.44
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 1.0,
+            "unit_price": 184.84,
+            "amount": 184.84
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 13.0,
+            "unit_price": 294.48,
+            "amount": 3828.24
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 7.0,
+            "unit_price": 370.72,
+            "amount": 2595.04
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 12.0,
+            "unit_price": 399.56,
+            "amount": 4794.72
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 18.0,
+            "unit_price": 81.62,
+            "amount": 1469.16
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 9.0,
+            "unit_price": 369.84,
+            "amount": 3328.56
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 11.0,
+            "unit_price": 46.93,
+            "amount": 516.23
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 5.0,
+            "unit_price": 53.24,
+            "amount": 266.2
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 14.0,
+            "unit_price": 126.5,
+            "amount": 1771.0
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 8.0,
+            "unit_price": 247.06,
+            "amount": 1976.48
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 17.0,
+            "unit_price": 172.39,
+            "amount": 2930.63
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 15.0,
+            "unit_price": 200.22,
+            "amount": 3003.3
+          }
+        ],
+        "subtotal": 40112.96,
+        "tax": 8022.59,
+        "total": 48135.55
+      }
+    },
+    {
+      "id": "inv_012",
+      "currency": "EUR",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 2.9,
+      "tokens": 1534,
+      "extracted": {
+        "vendor_name": "Blue Mesa Consulting",
+        "invoice_number": "INV-l0l2II",
+        "invoice_date": "2025-01-08",
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 12.0,
+            "unit_price": 356.49,
+            "amount": 4277.88
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 4.0,
+            "unit_price": 213.7,
+            "amount": 854.8
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 14.0,
+            "unit_price": 458.2,
+            "amount": 6414.8
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 8.0,
+            "unit_price": 371.91,
+            "amount": 2975.28
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 13.0,
+            "unit_price": 343.61,
+            "amount": 4466.93
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 11.0,
+            "unit_price": 106.16,
+            "amount": 1167.76
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 20.0,
+            "unit_price": 360.04,
+            "amount": 7200.8
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 20.0,
+            "unit_price": 256.76,
+            "amount": 5135.2
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 15.0,
+            "unit_price": 96.57,
+            "amount": 1448.55
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 9.0,
+            "unit_price": 204.23,
+            "amount": 1838.07
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 10.0,
+            "unit_price": 315.24,
+            "amount": 3152.4
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 18.0,
+            "unit_price": 242.35,
+            "amount": 4362.3
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 9.0,
+            "unit_price": 244.96,
+            "amount": 2204.64
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 13.0,
+            "unit_price": 457.56,
+            "amount": 5948.28
+          }
+        ],
+        "subtotal": 51447.69,
+        "tax": 5144.77,
+        "total": 56592.46
+      }
+    },
+    {
+      "id": "inv_013",
+      "currency": "EUR",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 3.1,
+      "tokens": 1632,
+      "extracted": {
+        "vendor_name": "Lumen Print Studio",
+        "invoice_number": "INV-O1II0B",
+        "invoice_date": "2024-10-03",
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 15.0,
+            "unit_price": 399.4,
+            "amount": 5991.0
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 14.0,
+            "unit_price": 305.01,
+            "amount": 4270.14
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 6.0,
+            "unit_price": 210.81,
+            "amount": 1264.86
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 11.0,
+            "unit_price": 76.65,
+            "amount": 843.15
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 17.0,
+            "unit_price": 69.9,
+            "amount": 1188.3
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 15.0,
+            "unit_price": 108.16,
+            "amount": 1622.4
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 18.0,
+            "unit_price": 209.51,
+            "amount": 3771.18
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 16.0,
+            "unit_price": 82.99,
+            "amount": 1327.84
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 10.0,
+            "unit_price": 161.47,
+            "amount": 1614.7
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 13.0,
+            "unit_price": 42.63,
+            "amount": 554.19
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 10.0,
+            "unit_price": 498.65,
+            "amount": 4986.5
+          },
+          {
+            "description": "Training workshop seat",
+            "quantity": 3.0,
+            "unit_price": 183.06,
+            "amount": 549.18
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 5.0,
+            "unit_price": 57.35,
+            "amount": 286.75
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 13.0,
+            "unit_price": 339.55,
+            "amount": 4414.15
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 4.0,
+            "unit_price": 328.7,
+            "amount": 1314.8
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 1.0,
+            "unit_price": 432.52,
+            "amount": 432.52
+          }
+        ],
+        "subtotal": 34431.66,
+        "tax": 6886.33,
+        "total": 41317.99
+      }
+    },
+    {
+      "id": "inv_014",
+      "currency": "USD",
+      "fully_correct": false,
+      "problems": [
+        "invoice_date: expected '2024-03-04', got '2024-04-03'"
+      ],
+      "latency_s": 3.6,
+      "tokens": 1593,
+      "extracted": {
+        "vendor_name": "Tandem Packaging Co",
+        "invoice_number": "INV-8OSZ00",
+        "invoice_date": "2024-04-03",
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "LED desk lamp",
+            "quantity": 7.0,
+            "unit_price": 103.97,
+            "amount": 727.79
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 4.0,
+            "unit_price": 168.05,
+            "amount": 672.2
+          },
+          {
+            "description": "Fire extinguisher, 2 kg",
+            "quantity": 9.0,
+            "unit_price": 283.59,
+            "amount": 2552.31
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 11.0,
+            "unit_price": 226.19,
+            "amount": 2488.09
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 13.0,
+            "unit_price": 50.68,
+            "amount": 658.84
+          },
+          {
+            "description": "A4 copy paper, 500 sheets",
+            "quantity": 16.0,
+            "unit_price": 169.05,
+            "amount": 2704.8
+          },
+          {
+            "description": "Laser printer toner cartridge",
+            "quantity": 14.0,
+            "unit_price": 313.4,
+            "amount": 4387.6
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 13.0,
+            "unit_price": 308.48,
+            "amount": 4010.24
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 11.0,
+            "unit_price": 491.07,
+            "amount": 5401.77
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 8.0,
+            "unit_price": 331.81,
+            "amount": 2654.48
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 20.0,
+            "unit_price": 267.3,
+            "amount": 5346.0
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 9.0,
+            "unit_price": 168.85,
+            "amount": 1519.65
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 11.0,
+            "unit_price": 156.86,
+            "amount": 1725.46
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 15.0,
+            "unit_price": 57.61,
+            "amount": 864.15
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 13.0,
+            "unit_price": 106.42,
+            "amount": 1383.46
+          }
+        ],
+        "subtotal": 37096.84,
+        "tax": 1854.84,
+        "total": 38951.68
+      }
+    },
+    {
+      "id": "inv_015",
+      "currency": "GBP",
+      "fully_correct": true,
+      "problems": [],
+      "latency_s": 3.2,
+      "tokens": 1688,
+      "extracted": {
+        "vendor_name": "Summit Industrial Parts",
+        "invoice_number": "INV-B0BlS0",
+        "invoice_date": "2025-12-06",
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Training workshop seat",
+            "quantity": 7.0,
+            "unit_price": 285.85,
+            "amount": 2000.95
+          },
+          {
+            "description": "Cloud hosting, monthly plan",
+            "quantity": 1.0,
+            "unit_price": 315.42,
+            "amount": 315.42
+          },
+          {
+            "description": "Coffee beans, 1 kg",
+            "quantity": 7.0,
+            "unit_price": 389.42,
+            "amount": 2725.94
+          },
+          {
+            "description": "Safety helmet, class E",
+            "quantity": 10.0,
+            "unit_price": 344.11,
+            "amount": 3441.1
+          },
+          {
+            "description": "Cardboard shipping box, large",
+            "quantity": 12.0,
+            "unit_price": 124.23,
+            "amount": 1490.76
+          },
+          {
+            "description": "Packing tape, 6 rolls",
+            "quantity": 19.0,
+            "unit_price": 184.73,
+            "amount": 3509.87
+          },
+          {
+            "description": "LED desk lamp",
+            "quantity": 6.0,
+            "unit_price": 96.86,
+            "amount": 581.16
+          },
+          {
+            "description": "Whiteboard markers, set of 12",
+            "quantity": 18.0,
+            "unit_price": 406.57,
+            "amount": 7318.26
+          },
+          {
+            "description": "Business cards, box of 500",
+            "quantity": 15.0,
+            "unit_price": 20.85,
+            "amount": 312.75
+          },
+          {
+            "description": "Industrial gloves, pair",
+            "quantity": 6.0,
+            "unit_price": 392.44,
+            "amount": 2354.64
+          },
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 5.0,
+            "unit_price": 157.29,
+            "amount": 786.45
+          },
+          {
+            "description": "USB-C docking station",
+            "quantity": 13.0,
+            "unit_price": 309.53,
+            "amount": 4023.89
+          },
+          {
+            "description": "Data backup subscription",
+            "quantity": 1.0,
+            "unit_price": 83.48,
+            "amount": 83.48
+          },
+          {
+            "description": "Network cable, 10 m",
+            "quantity": 14.0,
+            "unit_price": 236.67,
+            "amount": 3313.38
+          },
+          {
+            "description": "Pallet wrap, 20 inch",
+            "quantity": 5.0,
+            "unit_price": 266.29,
+            "amount": 1331.45
+          },
+          {
+            "description": "Standing desk frame",
+            "quantity": 4.0,
+            "unit_price": 286.91,
+            "amount": 1147.64
+          },
+          {
+            "description": "Consulting hours, senior analyst",
+            "quantity": 6.0,
+            "unit_price": 171.44,
+            "amount": 1028.64
+          }
+        ],
+        "subtotal": 35765.78,
+        "tax": 1788.29,
+        "total": 37554.07
+      }
+    }
+  ],
+  "errors": [],
+  "field_stats": {
+    "vendor_name": [
+      15,
+      15
+    ],
+    "invoice_number": [
+      14,
+      15
+    ],
+    "invoice_date": [
+      10,
+      15
+    ],
+    "currency": [
+      15,
+      15
+    ],
+    "subtotal": [
+      15,
+      15
+    ],
+    "tax": [
+      15,
+      15
+    ],
+    "total": [
+      15,
+      15
+    ],
+    "line_item_count": [
+      15,
+      15
+    ],
+    "item_description": [
+      255,
+      255
+    ],
+    "item_quantity": [
+      255,
+      255
+    ],
+    "item_unit_price": [
+      255,
+      255
+    ],
+    "item_amount": [
+      255,
+      255
+    ]
+  }
+}

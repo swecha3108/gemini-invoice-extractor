@@ -1,0 +1,107 @@
+{
+  "vendor_name": "Lumen Print Studio",
+  "invoice_number": "INV-O1II0B",
+  "invoice_date": "2024-10-03",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 15.0,
+      "unit_price": 399.4,
+      "amount": 5991.0
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 14.0,
+      "unit_price": 305.01,
+      "amount": 4270.14
+    },
+    {
+      "description": "A4 copy paper, 500 sheets",
+      "quantity": 6.0,
+      "unit_price": 210.81,
+      "amount": 1264.86
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 11.0,
+      "unit_price": 76.65,
+      "amount": 843.15
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 17.0,
+      "unit_price": 69.9,
+      "amount": 1188.3
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 15.0,
+      "unit_price": 108.16,
+      "amount": 1622.4
+    },
+    {
+      "description": "Coffee beans, 1 kg",
+      "quantity": 18.0,
+      "unit_price": 209.51,
+      "amount": 3771.18
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 16.0,
+      "unit_price": 82.99,
+      "amount": 1327.84
+    },
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 10.0,
+      "unit_price": 161.47,
+      "amount": 1614.7
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 13.0,
+      "unit_price": 42.63,
+      "amount": 554.19
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 10.0,
+      "unit_price": 498.65,
+      "amount": 4986.5
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 3.0,
+      "unit_price": 183.06,
+      "amount": 549.18
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 5.0,
+      "unit_price": 57.35,
+      "amount": 286.75
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 13.0,
+      "unit_price": 339.55,
+      "amount": 4414.15
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 4.0,
+      "unit_price": 328.7,
+      "amount": 1314.8
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 1.0,
+      "unit_price": 432.52,
+      "amount": 432.52
+    }
+  ],
+  "subtotal": 34431.66,
+  "tax": 6886.33,
+  "total": 41317.99
+}

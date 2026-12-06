@@ -1,0 +1,119 @@
+{
+  "vendor_name": "Harbor & Finch Ltd",
+  "invoice_number": "INV-OSBSZ1",
+  "invoice_date": "2024-04-10",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Laser printer toner cartridge",
+      "quantity": 5.0,
+      "unit_price": 49.88,
+      "amount": 249.4
+    },
+    {
+      "description": "Network cable, 10 m",
+      "quantity": 2.0,
+      "unit_price": 299.74,
+      "amount": 599.48
+    },
+    {
+      "description": "Whiteboard markers, set of 12",
+      "quantity": 13.0,
+      "unit_price": 482.56,
+      "amount": 6273.28
+    },
+    {
+      "description": "Cardboard shipping box, large",
+      "quantity": 1.0,
+      "unit_price": 39.76,
+      "amount": 39.76
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": 4.0,
+      "unit_price": 203.2,
+      "amount": 812.8
+    },
+    {
+      "description": "Data backup subscription",
+      "quantity": 10.0,
+      "unit_price": 196.32,
+      "amount": 1963.2
+    },
+    {
+      "description": "A4 copy paper, 500 sheets",
+      "quantity": 1.0,
+      "unit_price": 424.42,
+      "amount": 424.42
+    },
+    {
+      "description": "Industrial gloves, pair",
+      "quantity": 1.0,
+      "unit_price": 110.68,
+      "amount": 110.68
+    },
+    {
+      "description": "Ergonomic office chair",
+      "quantity": 2.0,
+      "unit_price": 237.64,
+      "amount": 475.28
+    },
+    {
+      "description": "Fire extinguisher, 2 kg",
+      "quantity": 13.0,
+      "unit_price": 212.8,
+      "amount": 2766.4
+    },
+    {
+      "description": "Pallet wrap, 20 inch",
+      "quantity": 19.0,
+      "unit_price": 316.58,
+      "amount": 6015.02
+    },
+    {
+      "description": "Consulting hours, senior analyst",
+      "quantity": 9.0,
+      "unit_price": 171.76,
+      "amount": 1545.84
+    },
+    {
+      "description": "Business cards, box of 500",
+      "quantity": 10.0,
+      "unit_price": 169.63,
+      "amount": 1696.3
+    },
+    {
+      "description": "Cloud hosting, monthly plan",
+      "quantity": 14.0,
+      "unit_price": 380.23,
+      "amount": 5323.22
+    },
+    {
+      "description": "Standing desk frame",
+      "quantity": 4.0,
+      "unit_price": 71.63,
+      "amount": 286.52
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": 4.0,
+      "unit_price": 10.42,
+      "amount": 41.68
+    },
+    {
+      "description": "Packing tape, 6 rolls",
+      "quantity": 15.0,
+      "unit_price": 399.53,
+      "amount": 5992.95
+    },
+    {
+      "description": "Training workshop seat",
+      "quantity": 6.0,
+      "unit_price": 342.63,
+      "amount": 2055.78
+    }
+  ],
+  "subtotal": 36672.01,
+  "tax": 7334.4,
+  "total": 44006.41
+}
